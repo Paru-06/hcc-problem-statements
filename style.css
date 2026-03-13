@@ -1,0 +1,289 @@
+body{
+font-family: Arial;
+margin:0;
+background:#f5f7fb;
+}
+
+header{
+text-align:center;
+padding:20px;
+background:white;
+}
+
+.college-header{
+display:flex;
+align-items:center;
+justify-content:center;
+gap:20px;
+}
+
+.logo{
+width:80px;
+}
+
+.college-text{
+max-width:600px;
+}
+
+.logo-row img{
+height:50px;
+margin:10px;
+}
+
+.innovation{
+color:#1a3c7d;
+margin-top:10px;
+}
+
+.banner{
+background:url("banner.jpg");
+background-size:cover;
+padding:100px;
+text-align:center;
+color:white;
+font-size:35px;
+font-weight:bold;
+border-radius:20px;
+}
+
+.controls{
+text-align:center;
+margin:20px;
+}
+
+input{
+padding:10px;
+width:300px;
+border-radius:5px;
+border:1px solid #ccc;
+}
+
+.table-container{
+width:90%;
+max-width:1400px;
+margin:40px auto;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+background:white;
+border-radius:8px;
+overflow:hidden;
+box-shadow:0 4px 12px rgba(0,0,0,0.1);
+}
+
+th,td{
+padding:12px;
+border:1px solid #ddd;
+text-align:left;
+}
+
+th{
+background:#0b2e6b;
+color:white;
+}
+
+tr:hover{
+background:#f1f1f1;
+}
+
+.top-controls{
+display:flex;
+justify-content:center;
+align-items:center;
+gap:40px;
+margin:30px 0;
+flex-wrap:wrap;
+}
+
+.top-controls select,
+.top-controls input{
+padding:8px 12px;
+border-radius:6px;
+border:1px solid #ccc;
+}
+
+#customSearch{
+width:280px;
+}
+
+.banner{
+    background-image: url("img1.png");
+    background-size: cover;
+    background-position: center;
+    height: 100px;   /* controls banner height */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.banner h1{
+    color: white;
+    font-size: 40px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.6);
+}
+
+
+.top-controls{
+display:flex;
+justify-content:center;
+align-items:center;
+gap:25px;
+flex-wrap:wrap;
+margin:25px auto;
+width:90%;
+}
+
+.top-controls select,
+.top-controls input{
+padding:8px 12px;
+border-radius:6px;
+border:1px solid #ccc;
+font-size:14px;
+}
+
+#customSearch{
+width:280px;
+}
+
+body{
+font-family: 'Poppins', sans-serif;
+background:#f5f7fb;
+}
+
+/* Background behind glass */
+
+.header-bg{
+padding:40px 0;
+background: linear-gradient(135deg,#eef2ff,#dfe7ff);
+display:flex;
+justify-content:center;
+}
+
+/* Glass card */
+
+.glass-card{
+position:relative;
+width:85%;
+padding:40px;
+
+background: rgba(255,255,255,0.25);
+backdrop-filter: blur(18px);
+-webkit-backdrop-filter: blur(18px);
+
+border-radius:20px;
+border:1px solid rgba(255,255,255,0.4);
+
+box-shadow:0 10px 40px rgba(0,0,0,0.15);
+
+text-align:center;
+}
+
+/* logos */
+
+.logo-left{
+position:absolute;
+left:60px;   /* same as card padding */
+top:17%;
+transform:translateY(-50%);
+}
+
+.logo-right{
+position:absolute;
+right:40px;  /* same as card padding */
+top:17%;
+transform:translateY(-50%);
+}
+
+/* HCC logo */
+
+.logo-left img{
+width:130px;
+height:auto;
+}
+
+/* IIC logo */
+
+.logo-right img{
+width:250px;
+height:auto;
+}
+/* typography */
+
+.college-info h1{
+font-size:28px;
+color:#2c3e7c;
+font-weight:700;
+margin-bottom:10px;
+}
+
+.college-info p{
+font-size:15px;
+color:#444;
+line-height:1.6;
+}
+
+.college-info h2{
+margin-top:15px;
+font-size:24px;
+color:#3a5ccf;
+}
+
+.tagline{
+margin-top:8px;
+color:#666;
+}
+
+body{
+background: linear-gradient(135deg,#eef2ff,#dfe7ff);
+}
+
+.banner img{
+width:90%;
+display:block;
+margin:20px auto;
+border-radius:20px;
+max-height:320px;
+object-fit:cover;
+box-shadow:0 12px 30px rgba(0,0,0,0.15);
+}
+
+.table-container{
+width:90%;
+margin:auto;
+margin-top:30px;
+}
+
+#problemTable tbody tr:hover{
+background:#eaf0ff;
+transition:0.2s;
+}
+
+#problemTable{
+border-radius:12px;
+overflow:hidden;
+box-shadow:0 10px 25px rgba(0,0,0,0.1);
+}
+
+#problemTable tbody tr:nth-child(even){
+background:#f7f9ff;
+}
+
+#problemTable tbody tr:nth-child(odd){
+background:#ffffff;
+}
+
+.dataTables_wrapper .dataTables_paginate .paginate_button{
+background:#f0f2ff;
+border-radius:6px;
+margin:2px;
+padding:5px 10px;
+}
+
+.dataTables_wrapper .dataTables_paginate .paginate_button.current{
+background:#1f356e;
+color:white !important;
+}

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>HCIICT Problem Statements</title>
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet" href="https://cdn.datatables.net/1.13.6/css/jquery.dataTables.min.css">
+
+<script src="https://code.jquery.com/jquery-3.7.1.js"></script>
+
+<script src="https://cdn.datatables.net/1.13.6/js/jquery.dataTables.min.js"></script>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="header-bg">
+
+<div class="glass-card">
+
+<div class="logo-left">
+<img src="hcc.png">
+</div>
+
+<div class="college-info">
+
+<h1>Holy Cross College (Autonomous)</h1>
+
+<p>
+Affiliated to Bharathidasan University <br>
+Nationally Accredited (4th Cycle) with A++ Grade (CGPA 3.75/4) by NAAC <br>
+52nd Rank in NIRF <br>
+College with Potential for Excellence <br>
+Tiruchirappalli - 620002
+</p>
+
+<h2>Holy Cross Innovation and Incubation Council (HCIICT)</h2>
+
+</div>
+
+<div class="logo-right">
+<img src="iic.png">
+</div>
+
+<!-- HERO IMAGE -->
+<section class="banner">
+</section>
+
+</div>
+
+</header>
+
+<div class="top-controls">
+
+<div>
+<label>Theme:</label>
+<select id="themeFilter">
+<option value="">All Themes</option>
+</select>
+</div>
+
+<div>
+<input type="text" id="customSearch" placeholder="Search Problem Statements">
+</div>
+
+<div>
+<label>Show</label>
+<select id="entrySelect">
+<option value="10">10</option>
+<option value="50">50</option>
+<option value="100">100</option>
+<option value="-1">All</option>
+</select>
+entries
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- TABLE -->
+<div class="table-container">
+
+<table id="problemTable" class="display">
+
+<thead>
+<tr>
+<th>S.No</th>
+<th>Problem Statement ID</th>
+<th>Title</th>
+<th>Category</th>
+<th>Theme</th>
+<th>Description</th>
+</tr>
+</thead>
+
+<tbody></tbody>
+
+</table>
+
+</div>
+
+<script src="script.js"></script>
